@@ -1,16 +1,78 @@
-## My name is Cassia...
 
-...being alive is something very important to me... and what comes from this life can only be wonderful...
+# Hi, I'm KaKaNew! 👋
 
-- 🔭 “There are two means of refuge from the miseries of life: music and cats.” ― Théophile Gautier
-- 🌱 "We can complain because rose bushes have thorns, or rejoice because thorns have roses." — Alphonse Karr 
-- 👯 "Make improvements, not excuses. Seek respect, not attention." — Roy T. Bennett
-- 🤔 "When we love, we always strive to become better than we are. When we strive to become better than we are, everything around us becomes better too."
-— Paulo Coelho
-<!--
-- 💬 "Goodbye," said the fox. "And now here is my secret, a very simple secret: It is only with the heart that one can see rightly; what is essential is invisible to the eye."
-— Antoine de Saint-Exupéry
-- 📫 "Education never ends, Watson. It is a series of lessons, with the greatest for the last." — Arthur Conan Doyle
-- 😄 "I like living. I have sometimes been wildly, despairingly, acutely miserable, racked with sorrow; but through it all I still know quite certainly that just to be alive is a grand thing." — Agatha Christie
-- ⚡ “Life appears to me too short to be spent in nursing animosity or registering wrongs.” ― Charlotte Bronte, Jane Eyre
--->
+### Software Engineer | Writer | Creator
+
+*Between code and verses, ideas become projects.*
+
+## 💻 About Me
+
+I'm a Software Engineer from Brazil, passionate about technology,
+literature, creativity, and continuous learning.
+
+My professional and academic interests include:
+
+- Software Engineering
+- Software Architecture and Development
+- Information Security
+- IT Governance
+- Automation and Artificial Intelligence
+- Technical Documentation and Knowledge Management
+
+I believe that technology is not only about writing code,
+but also about transforming ideas into meaningful solutions.
+
+## 📚 Learning & Professional Development
+
+I believe learning is a lifelong journey.
+
+My public repositories document my learning experiences,
+including:
+
+- Bootcamp projects
+- Programming exercises
+- Technical courses
+- Practical challenges
+- Proofs of concept
+- Technology experiments
+
+These repositories complement my professional portfolio
+and demonstrate the knowledge acquired throughout
+my learning journey.
+
+## 🚀 Personal Projects
+
+I'm also exploring independent software development,
+with interests in:
+
+- Android application development
+- WordPress plugin development
+- Editorial management tools
+- Digital content and accessibility
+- Interactive learning experiences
+
+Some of my projects are maintained in private repositories
+while they are being designed, developed, and tested.
+
+## ✒️ Beyond Code
+
+Technology and literature are two important parts of my life.
+
+I'm the creator of **Versos Online**, an independent project
+dedicated to literature, poetry, reflections, books,
+and creative expression.
+
+🌐 [Visit Versos Online](https://www.versosonline.com.br)
+
+## 🌱 Always Learning
+
+Curiosity, creativity, and continuous improvement
+are the foundations of my journey.
+
+---
+
+*There is always something new to learn,
+something meaningful to create,
+and another idea waiting to become a project.*
+
+**KaKaNew**
