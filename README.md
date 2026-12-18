@@ -76,3 +76,12 @@ something meaningful to create,
 and another idea waiting to become a project.*
 
 **KaKaNew**
+
+## Historical Learning Repository
+
+This repository is preserved as a record of my professional
+learning journey. It contains coursework, exercises, and
+projects developed during previous training programs.
+
+The technologies and implementations may reflect older
+versions and are not actively maintained.
